@@ -1,0 +1,37 @@
+<h2 mat-dialog-title>{{ title }}</h2>
+<form [formGroup]="destinoForm" (ngSubmit)="onSubmit()" class="destino-form">
+    <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Nome da Cidade</mat-label>
+        <input matInput formControlName="nomeCidade" required />
+        <mat-error *ngIf="destinoForm.get('nomeCidade')?.hasError('required')">
+            Nome da cidade é obrigatório
+        </mat-error>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill" class="full-width">
+        <mat-label>País</mat-label>
+        <input matInput formControlName="pais" required />
+        <mat-error *ngIf="destinoForm.get('pais')?.hasError('required')">
+            País é obrigatório
+        </mat-error>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Descrição</mat-label>
+        <textarea matInput formControlName="descricao" rows="3" s></textarea>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill" class="full-width">
+        <mat-label> Imagem</mat-label>
+        <input matInput formControlName="imagem" />
+    </mat-form-field>
+
+    <!-- ❌ REMOVER o campo pacotes -->
+
+    <div class="dialog-actions">
+        <button mat-raised-button color="warn" type="button" mat-dialog-close>Cancelar</button>
+        <button mat-raised-button color="primary" type="submit" [disabled]="destinoForm.invalid">
+            Salvar
+        </button>
+    </div>
+</form>

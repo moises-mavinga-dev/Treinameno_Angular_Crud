@@ -1,0 +1,44 @@
+<div class="dialog-container">
+
+    <h2 mat-dialog-title>{{ title }}</h2>
+
+    <form [formGroup]="pacoteForm" (ngSubmit)="onSubmit()" class="pacote-form">
+
+        <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Nome</mat-label>
+            <input matInput formControlName="nome" />
+            <mat-error *ngIf="pacoteForm.get('nome')?.hasError('required')">
+                Nome do pacote é obrigatório.
+            </mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Preço</mat-label>
+            <input type="number" matInput formControlName="preco" />
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Duração (Dias)</mat-label>
+            <input type="number" matInput formControlName="duracaoDias" />
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Disponibilidade</mat-label>
+            <input matInput formControlName="disponibilidade" />
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Destino ID</mat-label>
+            <input matInput formControlName="destinoId" />
+        </mat-form-field>
+
+        <div class="dialog-actions">
+            <button mat-stroked-button color="warn" type="button" mat-dialog-close>Cancelar</button>
+            <button mat-raised-button color="primary" type="submit" [disabled]="pacoteForm.invalid">
+        Salvar
+      </button>
+        </div>
+
+    </form>
+
+</div>

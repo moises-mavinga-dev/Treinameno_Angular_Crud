@@ -1,0 +1,123 @@
+{
+  "expenses": [
+    {
+      "title": "Resturant 2",
+      "category": "Food",
+      "amount": 50,
+      "date": "2025-05-09T23:00:00.000Z",
+      "id": 1
+    },
+    {
+      "id": 2,
+      "title": "Auto 1",
+      "category": "Auto",
+      "amount": 500,
+      "date": "02-05-2025"
+    },
+    {
+      "id": 3,
+      "title": "Eating 1",
+      "category": "Entertainment",
+      "amount": 450,
+      "date": "02-05-2025"
+    },
+    {
+      "id": 4,
+      "title": "Dating 1",
+      "category": "Dating",
+      "amount": 1000,
+      "date": "02-05-2025"
+    },
+    {
+      "title": "Travel 12",
+      "category": "Travel",
+      "amount": "5",
+      "date": "2025-05-14T23:00:00.000Z",
+      "id": 5
+    },
+    {
+      "id": 6,
+      "title": "Travel 1",
+      "category": "Travel",
+      "amount": 50,
+      "date": "02-05-2025"
+    },
+    {
+      "id": 7,
+      "title": "Travel 1",
+      "category": "Travel",
+      "amount": 50,
+      "date": "02-05-2025"
+    },
+    {
+      "id": 8,
+      "title": "Travel 1",
+      "category": "Travel",
+      "amount": 50,
+      "date": "02-05-2025"
+    },
+    {
+      "id": 9,
+      "title": "Travel 1",
+      "category": "Travel",
+      "amount": 50,
+      "date": "02-05-2025"
+    },
+    {
+      "id": 11,
+      "title": "Travel 1",
+      "category": "Travel",
+      "amount": 50,
+      "date": "02-05-2025"
+    },
+    {
+      "id": 12,
+      "title": "Travel 1",
+      "category": "Travel",
+      "amount": 50,
+      "date": "02-05-2025"
+    },
+    {
+      "id": 13,
+      "title": "Travel 1",
+      "category": "Travel",
+      "amount": 50,
+      "date": "02-05-2025"
+    },
+    {
+      "id": 14,
+      "title": "Travel 1",
+      "category": "Travel",
+      "amount": 50,
+      "date": "02-05-2025"
+    },
+    {
+      "title": "jhjjyuy",
+      "category": "Dating",
+      "amount": "bfuy",
+      "date": "2025-05-05T23:00:00.000Z",
+      "id": 1746919708700
+    },
+    {
+      "title": "Lembraca",
+      "category": "Entertainment",
+      "amount": "3",
+      "date": "2025-05-07T23:00:00.000Z",
+      "id": 1746944542952
+    },
+    {
+      "title": "fdg",
+      "category": "Travel",
+      "amount": "5",
+      "date": "2025-05-03T23:00:00.000Z",
+      "id": 1747077815479
+    },
+    {
+      "title": "Code",
+      "category": "Luxury",
+      "amount": "2025",
+      "date": "2025-05-13T23:00:00.000Z",
+      "id": 1747221118340
+    }
+  ]
+}

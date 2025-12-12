@@ -1,0 +1,20 @@
+        .sidenav {
+            width: 250px;
+            background-color: #2bbbd4;
+            border-radius: 0px !important;
+        }
+        
+        .main-content {
+            background-color: #f4f4f4;
+            padding: px;
+            padding-left: 2px;
+        }
+        
+        .app-title {
+            margin-left: 10px;
+        }
+        
+        .mat-toolbar {
+            background-color: #2bbbd4;
+            color: #fff;
+        }
